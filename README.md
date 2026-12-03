@@ -26,16 +26,16 @@ Indonesia sebagai value.
 
 ## Screenshots
 ### Tampilan awal
-![Tampilan awal](screenshots/awal.png)
+![Tampilan awal](screenshots/tampilan-awal.png)
 
 ### Kata ditemukan
-![Berhasil](screenshots/berhasil.png)
+![Berhasil](screenshots/kata-ditemukan.png)
 
 ### Kata tidak ditemukan
-![Tidak ada](screenshots/tidak-ada.png)
+![Tidak ada](screenshots/kata-tidak-ditemukan.png)
 
 ### Input kosong
-![Kosong](screenshots/kosong.png)
+![Kosong](screenshots/input-kosong.png)
 
 ## Struktur Program
 | File | Fungsi |
@@ -44,9 +44,6 @@ Indonesia sebagai value.
 | `KamusData.java` | Menyimpan kosakata di HashMap dan method pencarian |
 | `KamusGUI.java` | Tampilan GUI dan logika tombol |
 
-## Cara Menjalankan
-    javac -d out src/*.java
-    java -cp out Main
 
 ## Cara Kerja Singkat
 `HashMap.put(kata, arti)` menyimpan pasangan key-value, sedangkan
