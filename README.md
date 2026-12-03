@@ -24,7 +24,7 @@ Indonesia sebagai value.
 4. **Validasi input kosong**: muncul peringatan jika kolom kata belum diisi.
 5. **Lebih dari 100 kosakata** tersimpan di dalam HashMap.
 
-## Screenshot
+## Screenshots
 ### Tampilan awal
 ![Tampilan awal](screenshots/awal.png)
 
