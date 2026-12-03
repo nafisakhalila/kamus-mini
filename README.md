@@ -44,9 +44,6 @@ Indonesia sebagai value.
 | `KamusData.java` | Menyimpan kosakata di HashMap dan method pencarian |
 | `KamusGUI.java` | Tampilan GUI dan logika tombol |
 
-## Cara Menjalankan
-    javac -d out src/*.java
-    java -cp out Main
 
 ## Cara Kerja Singkat
 `HashMap.put(kata, arti)` menyimpan pasangan key-value, sedangkan
