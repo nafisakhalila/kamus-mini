@@ -32,7 +32,7 @@ Indonesia sebagai value.
 ![Berhasil](screenshots/kata-ditemukan.png)
 
 ### Kata tidak ditemukan
-![Tidak ada](screenshots/katatidak-ditemukan.png)
+![Tidak ada](screenshots/kata-tidak-ditemukan.png)
 
 ### Input kosong
 ![Kosong](screenshots/input-kosong.png)
