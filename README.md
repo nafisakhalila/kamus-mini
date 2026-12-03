@@ -26,16 +26,16 @@ Indonesia sebagai value.
 
 ## Screenshots
 ### Tampilan awal
-![Tampilan awal](screenshots/awal.png)
+![Tampilan awal](screenshots/tampilan-awal.png)
 
 ### Kata ditemukan
-![Berhasil](screenshots/berhasil.png)
+![Berhasil](screenshots/kata-ditemukan.png)
 
 ### Kata tidak ditemukan
-![Tidak ada](screenshots/tidak-ada.png)
+![Tidak ada](screenshots/katatidak-ditemukan.png)
 
 ### Input kosong
-![Kosong](screenshots/kosong.png)
+![Kosong](screenshots/input-kosong.png)
 
 ## Struktur Program
 | File | Fungsi |
